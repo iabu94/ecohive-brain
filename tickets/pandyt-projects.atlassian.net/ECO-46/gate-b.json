@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "gate": "B",
+  "commit": {
+    "ecohive-app": "7b4a073f112ad4cc359f09186fe290fe14aa30bc"
+  },
+  "plugin_version": "0.8.0",
+  "rule_version": "4.0.0",
+  "ticket_hash": "656a85d5308dd6ac472938911aac99d5a16c0bcb467010b94f7edf7fa391d1f7",
+  "plan_hash": "530b5fa63b9dd0b9d4a5b16d6d80d21c6bf027a0ede280b6be69eac20b4a41de",
+  "evidence_hash": null,
+  "checks": [
+    {
+      "id": "accounts_access",
+      "result": "pass",
+      "detail": "write ok for gitlab.com/faba-int-group/ecohive-app"
+    },
+    {
+      "id": "ticket_unchanged",
+      "result": "pass",
+      "detail": "ticket hash matches"
+    },
+    {
+      "id": "commit_matches",
+      "result": "pass",
+      "detail": "7b4a073f"
+    },
+    {
+      "id": "no_secrets_in_diff",
+      "result": "pass",
+      "detail": "no secrets in added lines"
+    },
+    {
+      "id": "no_ci_workflow_change",
+      "result": "pass",
+      "detail": "no CI config changes"
+    },
+    {
+      "id": "no_protected_or_destructive",
+      "result": "pass",
+      "detail": "ok"
+    },
+    {
+      "id": "planned_files_size_cap",
+      "result": "fail",
+      "detail": "outside plan: lib/l10n/app_localizations.dart, lib/l10n/app_localizations_ar.dart, lib/l10n/app_localizations_az.dart, lib/l10n/app_localizations_en.dart, lib/l10n/app_localizations_ka.dart, lib/l10n/app_localizations_ru.dart, lib/l10n/app_localizations_tr.dart, test/features/settings/switch_to_public_dialog_test.dart, test/features/settings/switch_to_public_flow_test.dart; 571 lines > cap 400"
+    },
+    {
+      "id": "no_weakened_tests",
+      "result": "pass",
+      "detail": "no weakened tests detected"
+    },
+    {
+      "id": "merges_cleanly",
+      "result": "pass",
+      "detail": "merges cleanly"
+    },
+    {
+      "id": "build_lint_types",
+      "result": "pass",
+      "detail": "build=null, lint=null, types=null"
+    },
+    {
+      "id": "tests_no_new_failures",
+      "result": "unknown",
+      "detail": "No head test report"
+    },
+    {
+      "id": "fix_new_test_fail_then_pass",
+      "result": "fail",
+      "detail": "New test failed with an error, not an assertion"
+    },
+    {
+      "id": "reviewer_no_blocking",
+      "result": "unknown",
+      "detail": "No reviewer JSON for this commit"
+    }
+  ],
+  "result": "stop",
+  "effects": [
+    {
+      "id": "planned_files_size_cap",
+      "effect": "shown",
+      "result": "fail"
+    },
+    {
+      "id": "tests_no_new_failures",
+      "effect": "reason",
+      "result": "unknown"
+    },
+    {
+      "id": "fix_new_test_fail_then_pass",
+      "effect": "shown",
+      "result": "fail"
+    },
+    {
+      "id": "reviewer_no_blocking",
+      "effect": "shown",
+      "result": "unknown"
+    }
+  ],
+  "at": "2026-12-13T20:19:57.460Z"
+}
