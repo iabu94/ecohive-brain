@@ -5,7 +5,7 @@
   "jira_account": "faba-jira",
   "type": "fix",
   "phase": "plan",
-  "status": "active",
+  "status": "paused",
   "mode": "attended",
   "lease": {
     "run_id": "61eb5d2ea3133d16ee0b7672f6c5b2c1",
@@ -19,5 +19,10 @@
   "repos": [],
   "questions": [],
   "approvals": [],
-  "pause": null
+  "pause": {
+    "reason": "session_end",
+    "message": "Session ended; run paused. Nothing was pushed to the code repo.",
+    "resume_command": "node scripts/step.js resume faba-jira/ECO-46",
+    "at": "2026-12-13T19:43:21.850Z"
+  }
 }
