@@ -17,12 +17,21 @@
   "plan_hash": null,
   "fix_round": 0,
   "repos": [],
-  "questions": [],
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Waiting on backend: the xp_earned notification text ('You earned N XP!') is built by the backend's handleXpAwarded and shown as-is by the app (OS push and Notification Center). Has the backend changed comment-XP notifications to read 'You earned N XP for adding a comment!'? If so, is any frontend change still needed?",
+      "recommended_answer": "Backend changes the message text; no frontend change needed beyond verifying tap-to-post routing still works.",
+      "answer": null,
+      "who": null,
+      "at": null
+    }
+  ],
   "approvals": [],
   "pause": {
-    "reason": "session_end",
-    "message": "Session ended; run paused. Nothing was pushed to the code repo.",
+    "reason": "questions",
+    "message": "Paused for questions. Nothing was pushed to the code repo.",
     "resume_command": "node scripts/step.js resume faba-jira/ECO-43",
-    "at": "2026-12-13T08:28:49.077Z"
+    "at": "2026-12-13T08:30:28.123Z"
   }
 }
