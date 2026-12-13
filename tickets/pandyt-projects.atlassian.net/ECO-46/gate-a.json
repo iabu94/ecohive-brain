@@ -30,8 +30,8 @@
     },
     {
       "id": "clean_tree_base_exists",
-      "result": "fail",
-      "detail": "Working tree is not clean"
+      "result": "pass",
+      "detail": "base=2ab98953"
     },
     {
       "id": "ticket_no_steering",
@@ -53,11 +53,6 @@
   "result": "stop",
   "effects": [
     {
-      "id": "clean_tree_base_exists",
-      "effect": "stop",
-      "result": "fail"
-    },
-    {
       "id": "fix_quotes_expected_actual",
       "effect": "shown",
       "result": "fail"
@@ -68,5 +63,5 @@
       "result": "fail"
     }
   ],
-  "at": "2026-12-13T19:38:23.224Z"
+  "at": "2026-12-13T19:43:14.238Z"
 }
