@@ -4,7 +4,7 @@
   "jira_site": "pandyt-projects.atlassian.net",
   "jira_account": "faba-jira",
   "type": "fix",
-  "phase": "intake",
+  "phase": "plan",
   "status": "active",
   "mode": "attended",
   "lease": {
