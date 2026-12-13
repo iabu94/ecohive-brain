@@ -5,7 +5,7 @@
   "plugin_version": "0.8.0",
   "rule_version": "4.0.0",
   "ticket_hash": "656a85d5308dd6ac472938911aac99d5a16c0bcb467010b94f7edf7fa391d1f7",
-  "plan_hash": "26ae041fd75a3f93879ec8e4c775ea1f26d81e48459fc79fe5f25f8823e681d8",
+  "plan_hash": "530b5fa63b9dd0b9d4a5b16d6d80d21c6bf027a0ede280b6be69eac20b4a41de",
   "evidence_hash": null,
   "checks": [
     {
@@ -63,5 +63,5 @@
       "result": "fail"
     }
   ],
-  "at": "2026-12-13T19:43:14.238Z"
+  "at": "2026-12-13T19:52:30.712Z"
 }
