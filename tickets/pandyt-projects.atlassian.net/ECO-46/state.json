@@ -4,14 +4,14 @@
   "jira_site": "pandyt-projects.atlassian.net",
   "jira_account": "faba-jira",
   "type": "fix",
-  "phase": "implement",
-  "status": "paused",
+  "phase": "verify",
+  "status": "active",
   "mode": "attended",
   "lease": {
     "run_id": "61eb5d2ea3133d16ee0b7672f6c5b2c1",
     "person": "Abdullah Mansoor",
     "machine": "GS-IT-00287",
-    "at": "2026-12-13T20:00:04.158Z"
+    "at": "2026-12-13T20:18:00.211Z"
   },
   "ticket_hash": "656a85d5308dd6ac472938911aac99d5a16c0bcb467010b94f7edf7fa391d1f7",
   "plan_hash": "530b5fa63b9dd0b9d4a5b16d6d80d21c6bf027a0ede280b6be69eac20b4a41de",
@@ -24,7 +24,7 @@
       "mr_draft": false,
       "branch": "fix/ECO-46-ecohive-app",
       "base_commit": "2ab98953afbf20eb7deb5528ba1ecf12ba36c022",
-      "head_commit": "2ab98953afbf20eb7deb5528ba1ecf12ba36c022",
+      "head_commit": "7b4a073f112ad4cc359f09186fe290fe14aa30bc",
       "worktree": "C:\\Users\\Dell\\.t2pr\\worktrees\\61eb5d2ea3133d16ee0b7672f6c5b2c1\\ecohive-app",
       "local_path": "C:\\D\\PANDYT\\ecohive-workspace\\ecohive-app"
     }
@@ -40,10 +40,5 @@
       "commit": null
     }
   ],
-  "pause": {
-    "reason": "session_end",
-    "message": "Session ended; run paused. Nothing was pushed to the code repo.",
-    "resume_command": "node scripts/step.js resume faba-jira/ECO-46",
-    "at": "2026-12-13T20:02:29.650Z"
-  }
+  "pause": null
 }
