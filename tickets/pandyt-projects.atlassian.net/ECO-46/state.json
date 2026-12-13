@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "ticket": "ECO-46",
+  "jira_site": "pandyt-projects.atlassian.net",
+  "jira_account": "faba-jira",
+  "type": "fix",
+  "phase": "intake",
+  "status": "active",
+  "mode": "attended",
+  "lease": {
+    "run_id": "61eb5d2ea3133d16ee0b7672f6c5b2c1",
+    "person": "Abdullah Mansoor",
+    "machine": "GS-IT-00287",
+    "at": "2026-12-13T19:37:04.513Z"
+  },
+  "ticket_hash": "656a85d5308dd6ac472938911aac99d5a16c0bcb467010b94f7edf7fa391d1f7",
+  "plan_hash": null,
+  "fix_round": 0,
+  "repos": [],
+  "questions": [],
+  "approvals": [],
+  "pause": null
+}
